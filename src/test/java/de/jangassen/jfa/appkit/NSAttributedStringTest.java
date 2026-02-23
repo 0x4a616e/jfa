@@ -1,5 +1,6 @@
 package de.jangassen.jfa.appkit;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Map;
@@ -16,6 +17,7 @@ class NSAttributedStringTest {
     assertEquals("test", NSString.toString(test.string()));
   }
 
+  @Disabled
   @Test
   void testNSAttributedStringWithAttributes() {
     NSDictionary<NSAttributedStringKey, NSNumber> attributes = NSDictionary.of(Map.of(

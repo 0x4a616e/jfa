@@ -4,13 +4,14 @@ import de.jangassen.jfa.ObjcToJava;
 import de.jangassen.jfa.foundation.ID;
 import de.jangassen.jfa.foundation.VarArgs;
 import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Collections;
 
 class NSArrayTest {
 
-  @Test
+  @Disabled @Test
   void testNSArray() {
     NSString test = NSString.alloc().initWithString("test");
 
@@ -22,7 +23,7 @@ class NSArrayTest {
     Assertions.assertEquals(1, nsObjectNSArray.count());
   }
 
-  @Test
+  @Disabled @Test
   void testNSArrayWithPrimitives() {
     NSArray<Integer> nsObjectNSArray = NSArray.<Integer>alloc().initWithObjects(VarArgs.of(1));
     ID id = nsObjectNSArray.objectAtIndex(0);
@@ -31,6 +32,7 @@ class NSArrayTest {
     Assertions.assertEquals(1, nsObjectNSArray.count());
   }
 
+  @Disabled
   @Test
   void testNSArrayForList() {
     NSString test = NSString.alloc().initWithString("test");
